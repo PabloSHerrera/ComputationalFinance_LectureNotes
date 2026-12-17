@@ -1,6 +1,6 @@
 # Computational Finance Lecture Notes
 
-Hi, I'm Pablo. I'm studying the Laurea Magistrale in Computational Finance at Padova, and this is where I upload the notes for each of my courses.
+Hi, I'm Pablo. I'm studying the Master's Degree in Computational Finance at Padova, and this is where I upload the notes for each of my courses.
 
 I write these notes myself, based on what I learn in class and in the way that makes things easiest for me to understand. I hope they make the material easier for you too.
 
